@@ -1,13 +1,13 @@
 main:
   - title: "Donate"
-    url: donate
+    url: /donate/
   - title: "Our Halls"
     url: /halls/
+  - title: "Membership"
+    url: /join/
   - title: "News & Events"
-    url: /categories/
-  - title: "Contact us"
-    url: /tags/
-  - title: "Members"
-    url: /page-archive/
-  - title: "Links"
-    url: /collection-archive/
+    url: /news/
+  - title: "About"
+    url: /about/
+  - title: "Contact"
+    url: /contact/

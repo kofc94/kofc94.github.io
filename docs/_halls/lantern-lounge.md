@@ -1,8 +1,11 @@
 ---
-title: "Lhasa Apso"
-excerpt: "The Lhasa Apso is a non-sporting dog breed originating in Tibet."
+title: "Lantern Lounge"
+excerpt: "The Lantern Lounge is an intimate space ideal for smaller gatherings and meetings."
+header:
+  image: /assets/images/lantern-lounge.png
+  teaser: /assets/images/lantern-lounge.png
 ---
 
-> The Lhasa Apso (/ˈlɑːsə ˈæpsoʊ/ lah-sə ap-soh) is a non-sporting dog breed originating in Tibet. It was bred as an interior sentinel in the Buddhist monasteries, to alert the monks to any intruders who entered. Lhasa is the capital city of Tibet, and apso is a word in the Tibetan language meaning "bearded", so, Lhasa Apso simply means "long-haired Lhasa dog". There are, however, some who claim that the word "apso" is a form of the Tibetan word "rapso", meaning "goat-like", which would make the equivalent translation "wooly Lhasa dog".
+The Lantern Lounge is a comfortable, intimate space ideal for smaller gatherings, meetings, showers, and receptions. With its own bar and a relaxed atmosphere, the Lantern Lounge is a great fit for functions that do not require the full capacity of the Heritage Hall.
 
-> <cite>From Wikipedia, the free encyclopedia</cite>
+To inquire about availability and rates, email us at [knightscouncil94@gmail.com](mailto:knightscouncil94@gmail.com).

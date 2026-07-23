@@ -7,34 +7,32 @@
 #
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
 
-title: ""
-email: your-email@example.com
+
+title: "Lexington Knights of Columbus"
+email: knightscouncil94@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Knights of Columbus Lexington Council 94. Chartered in 1894, serving
+  Lexington, Massachusetts and the surrounding communities for over a
+  century through charity, unity, fraternity and patriotism.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
 logo: /assets/images/logo.png
+masthead_title: "Lexington Council 94"
+
+# Footer / contact
+name: "Knights of Columbus — Lexington Council 94"
+location: "177 Bedford Street, Lexington, MA 02420"
 
 # Build settings
 remote_theme: mmistakes/minimal-mistakes@4.24.0
 plugins:
   - jekyll-feed
   - jekyll-include-cache
+
+include:
+  - .htaccess
+  - _pages
 
 collections:
   halls:
@@ -44,10 +42,10 @@ collections:
 
 # Defaults
 defaults:
-  # _halls
+  # _posts
   - scope:
       path: ""
-      type: halls
+      type: posts
     values:
       layout: single
       author_profile: true
@@ -55,3 +53,20 @@ defaults:
       comments: true
       share: true
       related: true
+  # _pages
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: false
+  # _halls
+  - scope:
+      path: ""
+      type: halls
+    values:
+      layout: single
+      read_time: false
+      author_profile: false
+      share: false
+      comments: false

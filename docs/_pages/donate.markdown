@@ -1,6 +1,7 @@
 ---
 title: "Donate"
 layout: single
+permalink: /donate/
 header:
   overlay_image: /assets/images/177bedford.png
   overlay_color: "#000"

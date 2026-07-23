@@ -1,18 +1,11 @@
 ---
-layout: page
-title: About
+title: "About Us"
+layout: single
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Chartered in 1894, Lexington Council 94 has served Lexington, Massachusetts and the surrounding communities for over a century.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+The Knights of Columbus is the world's largest Catholic fraternal service organization, founded on the principles of **charity, unity, fraternity and patriotism**. Our council hosts a wide range of activities throughout the year, including church activities, youth activities, family activities, community service, and council events.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+We are located just north of the historic Lexington Battle Green at 177 Bedford Street. Both of our halls — the Heritage Hall and the Lantern Lounge — are available for rent, and the proceeds support our charitable mission in the community.

@@ -1,6 +1,7 @@
 ---
 title: "Membership"
 layout: splash
+permalink: /join/
 header:
   overlay_image: /assets/images/177bedford.png
   overlay_color: "#000"
