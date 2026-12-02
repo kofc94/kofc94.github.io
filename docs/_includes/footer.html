@@ -1,0 +1,10 @@
+<footer class="site-footer">
+  <nav class="site-footer__nav" aria-label="Footer">
+    {% for item in site.data.navigation.main %}
+      <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+  <div class="site-footer__bottom">
+    <p>All Rights Reserved &copy; {{ site.time | date: '%Y' }} {{ site.name }}</p>
+  </div>
+</footer>

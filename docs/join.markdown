@@ -1,12 +1,7 @@
 ---
 title: "Membership"
-layout: splash
+layout: page
 permalink: /join/
-header:
-  overlay_image: /assets/images/177bedford.png
-  overlay_color: "#000"
-  overlay_filter: "0.3"
-
 ---
 # Become a Knight or an Associate Member
 

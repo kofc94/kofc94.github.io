@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<div class="hero hero--page">
+  <img class="hero__image" src="{{ page.hero.image | default: site.hero_image | relative_url }}" alt="">
+  <div class="hero__overlay"></div>
+  <h1 class="hero__title">{{ page.title }}</h1>
+</div>
+
+<div class="page-content">
+  <div class="page-content__inner">
+    {{ content }}
+
+    <div class="hall-grid">
+      {% assign halls = site.halls | sort: 'title' %}
+      {% for hall in halls %}
+      <a class="hall-grid__item" href="{{ hall.url | relative_url }}">
+        <div class="hall-grid__image" style="background-image: url('{{ hall.hero.image | relative_url }}');"></div>
+        <span class="hall-grid__label">{{ hall.title }}</span>
+        <span class="hall-grid__link">Learn More</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</div>

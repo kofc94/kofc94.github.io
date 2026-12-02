@@ -1,0 +1,137 @@
+.page-content {
+  padding: 2.5rem 1.5rem;
+
+  h1, h2, h3 {
+    @extend .display-heading;
+    font-size: 1.375rem;
+  }
+}
+
+.page-content__inner {
+  max-width: $max-width;
+  margin: 0 auto;
+}
+
+.page-content__inner--narrow {
+  max-width: 800px;
+}
+
+.page-content__inner--hall {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.hall-content .btn {
+  margin-top: 0.5rem;
+}
+
+.hall-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.hall-grid__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 260px;
+  color: #fff;
+  overflow: hidden;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+.hall-grid__image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.55);
+  transition: filter 0.2s ease;
+}
+
+.hall-grid__item:hover .hall-grid__image {
+  filter: brightness(0.4);
+}
+
+.hall-grid__label {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  font-family: $font-body;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+}
+
+.hall-grid__link {
+  position: relative;
+  font-family: $font-body;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.post__date {
+  color: $color-text-muted;
+  font-family: $font-body;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.post-list {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.post-list__item {
+  padding: 1rem 0;
+  border-top: 1px solid $color-border;
+
+  &:last-child {
+    border-bottom: 1px solid $color-border;
+  }
+
+  a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+  }
+
+  p {
+    margin: 0.4rem 0 0;
+    color: $color-text-muted;
+  }
+}
+
+.post-list__title {
+  font-family: $font-body;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: $color-navy;
+}
+
+.post-list__date {
+  color: $color-text-muted;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .page-content__inner--hall {
+    grid-template-columns: 1fr;
+  }
+
+  .hall-grid {
+    grid-template-columns: 1fr;
+  }
+}

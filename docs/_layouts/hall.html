@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="hero hero--page">
+  <img class="hero__image" src="{{ page.hero.image | default: site.hero_image | relative_url }}" alt="">
+  <div class="hero__overlay"></div>
+  <h1 class="hero__title">{{ page.title }}</h1>
+</div>
+
+<div class="page-content">
+  <div class="page-content__inner page-content__inner--hall">
+    <div class="hall-content">
+      {{ content }}
+      {% if page.booking %}
+      <a class="btn btn--primary" href="{{ page.booking.url }}">{{ page.booking.label }}</a>
+      {% endif %}
+    </div>
+
+    {% if page.gallery %}
+    <div class="gallery">
+      {% for img in page.gallery %}
+      <a class="gallery__item" href="{{ img.image | relative_url }}">
+        <img src="{{ img.image | relative_url }}" alt="{{ img.alt }}">
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</div>

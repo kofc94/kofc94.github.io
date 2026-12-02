@@ -2,7 +2,6 @@
 title: "Welcome to Lexington Council 94"
 date: 2024-02-06 19:32:08 -0500
 categories: news
-layout: single
 ---
 
 Welcome to the new home of the Knights of Columbus Lexington Council 94. Check back here for news, upcoming events, fundraisers, and community activities.

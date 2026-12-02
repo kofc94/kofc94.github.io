@@ -1,6 +1,5 @@
 ---
 title: "Contact Us"
-layout: single
 permalink: /contact/
 ---
 
