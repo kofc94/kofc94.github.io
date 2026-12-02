@@ -1,12 +1,6 @@
 ---
 title: "Donate"
-layout: single
 permalink: /donate/
-header:
-  overlay_image: /assets/images/177bedford.png
-  overlay_color: "#000"
-  overlay_filter: "0.3"
-
 ---
 # Thank You for your Generosity
 

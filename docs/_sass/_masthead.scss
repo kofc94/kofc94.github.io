@@ -1,0 +1,197 @@
+// Structure matched to the original site's actual header layout: the logo is
+// absolutely stretched to the FULL height of the header block (both rows),
+// sitting to the left of a stacked two-row column (tagline+utility on top,
+// main nav below) — not two independent full-width bars with a small logo
+// dropped into the second one.
+.masthead {
+  background: $color-navy;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.masthead__inner {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.masthead__logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+
+  img {
+    // logo.png has its white background baked into the file (not
+    // transparent), same as the original — no wrapper background needed.
+    // Fixed height (not 100%/stretch) so it can't get caught in a feedback
+    // loop with the nav column's height.
+    height: 5.5rem;
+    width: auto;
+  }
+}
+
+.masthead__right {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  align-self: stretch;
+  padding: 0.6rem 0 0.6rem 1.5rem;
+}
+
+.masthead__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: #fff;
+}
+
+.masthead__tagline {
+  font-family: $font-display;
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.masthead__utility {
+  font-family: $font-body;
+  font-weight: 400;
+  font-size: 1.0625rem;
+
+  a {
+    color: #fff;
+
+    &:hover {
+      color: rgba(255, 255, 255, 0.7);
+    }
+  }
+}
+
+.masthead__utility-divider {
+  margin: 0 0.5em;
+  opacity: 0.5;
+}
+
+.masthead__nav-row {
+  display: flex;
+  align-items: center;
+}
+
+.masthead__nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+
+  a {
+    white-space: nowrap;
+    display: inline-block;
+    color: #fff;
+    font-family: $font-body;
+    font-weight: 400;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    padding: 0.5rem 1.875rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+
+    &:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    &:hover {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+    }
+
+    &[aria-current="page"] {
+      color: $color-gold;
+    }
+  }
+}
+
+.masthead__toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.masthead__toggle-bar {
+  display: block;
+  height: 2px;
+  background: #fff;
+  border-radius: 1px;
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .masthead__inner {
+    flex-wrap: wrap;
+  }
+
+  .masthead__logo img {
+    height: auto;
+    max-height: 3rem;
+    padding: 0.5rem 0;
+  }
+
+  .masthead__utility {
+    display: none;
+  }
+
+  .masthead__top {
+    justify-content: flex-start;
+  }
+
+  .masthead__toggle {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .masthead__nav-row {
+    position: relative;
+    width: 100%;
+  }
+
+  .masthead__nav {
+    display: none;
+    position: absolute;
+    left: -1.5rem;
+    right: -1.5rem;
+    top: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    background: darken($color-navy, 6%);
+    padding: 0.5rem 1.5rem;
+
+    a {
+      padding: 0.75rem 0;
+      border-right: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  .masthead {
+    position: relative;
+    z-index: 20;
+  }
+
+  .masthead__nav.is-open {
+    display: flex;
+  }
+}

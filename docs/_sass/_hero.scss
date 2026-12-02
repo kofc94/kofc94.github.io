@@ -1,0 +1,60 @@
+// Heights, crop position, and source image (slide1.png) all matched directly
+// to the original site's fixed-height banner (.content-slider / .slide-inner),
+// which is *not* responsive-scaled — it stays a fixed pixel height and only
+// the width changes, so we do the same rather than a generic vh-based hero.
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero--home {
+  height: 450px;
+}
+
+.hero--home .hero__image {
+  object-position: left top;
+}
+
+.hero--home .hero__cta {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 2rem;
+}
+
+.hero--page {
+  height: 100px;
+}
+
+.hero--page .hero__image {
+  object-position: left 30%;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba($color-navy, 0.55);
+}
+
+.hero__title {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1.25rem;
+  margin: 0;
+  color: #fff;
+  font-family: $font-display;
+  font-size: 1.875rem;
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .hero--home {
+    height: 220px;
+  }
+}

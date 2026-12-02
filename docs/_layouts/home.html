@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<div class="hero hero--home">
+  <img class="hero__image" src="{{ page.hero.image | default: site.hero_image | relative_url }}" alt="">
+  {% if page.hero.button_label %}
+  <div class="hero__cta">
+    <a class="btn btn--outline" href="{{ page.hero.button_url | relative_url }}">{{ page.hero.button_label }}</a>
+  </div>
+  {% endif %}
+</div>
+
+{% if page.feature_row %}
+<div class="feature-row">
+  <div class="feature-row__inner">
+    {% for feature in page.feature_row %}
+    <a class="feature-card" href="{{ feature.url | relative_url }}">
+      <div class="feature-card__image"></div>
+      <span class="feature-card__label">{{ feature.label }}</span>
+      <p class="feature-card__text">{{ feature.text }}</p>
+      <span class="feature-card__link">Read More&hellip;</span>
+    </a>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
+<div class="chevron-divider" aria-hidden="true">
+  <img src="{{ '/assets/images/quicklinks-arrow.png' | relative_url }}" alt="" width="62" height="32">
+</div>
+
+<div class="intro">
+  <div class="intro__inner">
+    {% if page.intro_heading %}<h2 class="intro__heading display-heading">{{ page.intro_heading }}</h2>{% endif %}
+    <span class="intro__bar" aria-hidden="true"></span>
+    <div class="intro__text">
+      {{ content }}
+    </div>
+  </div>
+</div>

@@ -1,6 +1,6 @@
 ---
 title: "News & Events"
-layout: home
+layout: news
 permalink: /news/
 ---
 

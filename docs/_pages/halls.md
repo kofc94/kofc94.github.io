@@ -1,8 +1,7 @@
 ---
-title: Halls
-layout: collection
+title: Our Halls
+layout: halls-index
 permalink: /halls/
-collection: halls
-entries_layout: grid
-classes: wide
 ---
+
+Heritage Hall and Lantern Lounge are available for private parties and functions and have the ability to accommodate your business function needs.

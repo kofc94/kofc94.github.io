@@ -4,11 +4,11 @@
 
 @charset "utf-8";
 
-$link-color: #b22222;
-
-@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
-@import "minimal-mistakes"; // main partials
-
-.site-logo img {
-    max-height: 4rem;
-}
+@import "variables";
+@import "base";
+@import "masthead";
+@import "hero";
+@import "features";
+@import "footer";
+@import "pages";
+@import "gallery";

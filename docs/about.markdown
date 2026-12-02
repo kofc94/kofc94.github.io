@@ -1,6 +1,6 @@
 ---
 title: "About Us"
-layout: single
+layout: page
 permalink: /about/
 ---
 

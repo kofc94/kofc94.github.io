@@ -1,0 +1,21 @@
+// Colors and fonts measured directly off lexingtonkofc.org's computed styles
+// (see kofc94-migration.md) so this matches, not just approximates, the original.
+$color-navy: #102e6e; // rgb(16,46,110) — header, nav, quicklinks band
+$color-rust: #cd2525; // rgb(205,37,37) — card labels, accents
+$color-rust-dark: #a81d1d;
+$color-gold: #f7be22; // rgb(247,190,34) — active/current nav link
+$color-text: #373737; // rgb(55,55,55) — body copy
+$color-text-muted: #8e8e8d; // rgb(142,142,141) — "Read More..." gray variant
+$color-border: #dddddd;
+$color-bg: #ffffff;
+
+// Original site loads Source Sans Pro from Google Fonts for all UI text/body
+// copy, and falls back to the system "Copperplate" font (Mac/iOS only, else a
+// generic decorative fallback) for a handful of large display headings. We
+// keep the exact same stack rather than substituting a lookalike webfont.
+$font-body: "Source Sans Pro", sans-serif;
+$font-display: Copperplate, "Copperplate Gothic Light", fantasy;
+
+$max-width: 1200px;
+
+$breakpoint-mobile: 700px;
