@@ -1,0 +1,17 @@
+# Local OpenTofu / Terraform working files
+.terraform/
+.terraform.tfstate.lock.info
+
+# State should never be committed (it lives in S3 and can contain secrets)
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Do not commit variable files that may hold secrets. terraform.tfvars in this
+# directory holds only non-secret config and is committed intentionally.
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
